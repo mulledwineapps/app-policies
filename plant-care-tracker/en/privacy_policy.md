@@ -1,12 +1,12 @@
-# Plant Care Tracker Privacy Policy
+# Florimi Privacy Policy
 
-Last updated November 11, 2026.
+Last updated November 29, 2026.
 
-This policy describes how Plant Care Tracker, developed by Mulledwineapps, handles data. You can use the app without an account.
+This policy describes how Florimi, developed by Mulledwineapps, handles data. You can use the app without an account.
 
 ## Plant records and photos
 
-The app stores your plant records, tags, photos, and related details such as capture dates on your device. The app uses these data to manage your collection and display your gallery and archive. The app does not send the contents of your collection to the developer or to analytics services.
+The app stores your plant records, tags, journal entries (including text notes), photos, and related details such as capture dates on your device. The app uses these data to manage your collection and journal and display your gallery and archive. The app does not send the contents of your collection to the developer or to analytics services. In particular, product analytics events do not contain plant or tag names, note text, photos, file paths, search queries, or identifiers of individual plants or journal entries.
 
 The app uses the camera when you choose to take plant photos. When you import photos, the app reads the files you select and may use the capture date from their metadata. If you export a photo or a backup, the file is saved to the location you choose. On older Android versions, saving a photo to the system gallery may require permission to write to shared storage.
 
@@ -14,9 +14,9 @@ If you save files to a cloud storage service or use system backups, the provider
 
 ## Android analytics and crash reports
 
-The Android release may include the following services:
+The Android release uses the following services (AppMetrica is activated when a valid configuration key is present):
 
-- **AppMetrica (Yandex)** receives information about app launches and sessions, app version, device model, OS version, technical identifiers, and IP address. The service may infer your country from your IP address. If you submit a rating within the app, the service receives the rating value. These data help the developer understand how the app works and how people use it. [AppMetrica data security documentation](https://appmetrica.yandex.com/docs/en/new-users/data-security)
+- **AppMetrica (Yandex)** receives information about app launches and sessions, app version, device model, OS version, technical identifiers, and IP address. The service may infer your country from your IP address. The service also receives events about feature usage (such as creating plants or journal entries, opening sections, and using the camera, tags or statistics), event parameters (such as photo counts and entry types), aggregate collection metrics (counts of plants, archived plants, entries, photos and tags), and backup operation outcomes without backup contents. Collection of device location and advertising identifiers is disabled in AppMetrica; approximate country inference from the IP address remains possible. These data are used for product analytics, understanding feature usage and improving the app. [AppMetrica data security documentation](https://appmetrica.yandex.com/docs/en/new-users/data-security)
 - **VK Tracer** receives reports about crashes and freezes. A report may include the error message, stack trace, app version, device model, and OS version. The developer uses these reports to diagnose and fix problems. [Tracer crash reporting documentation](https://apptracer.ru/doc/intro/crashes/)
 
 ## Retention and deletion
