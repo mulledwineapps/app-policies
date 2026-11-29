@@ -14,9 +14,11 @@ Diary records are stored locally. When you use account and cloud backup features
 
 We use AppMetrica (Yandex) to understand feature usage and improve the app. The service may receive information about app installations, launches and sessions, app and operating system versions, device characteristics, technical identifiers and network information, including IP addresses.
 
-Product analytics events may include screen visits, timer and editor usage, sleep type (day or night), sleep duration ranges, whether a note is present, tag counts, selected statistics periods, metric detail views and metric visibility changes. Statistics analytics may include metric type identifiers and the number and types of displayed insights, but not their actual values or text.
+Product analytics events may include screen visits, timer and editor usage, the sleep type selection mode (automatic or manual selection of day or night sleep), whether a note is present, tag counts, selected statistics periods, metric detail views and metric visibility changes. Statistics analytics may include metric type identifiers and the number and types of displayed insights, but not their actual values or text.
 
 Product event parameters do not include children's names, birth dates, child profile identifiers, note contents, complete sleep records or exact sleep dates and times. Advertising identifier collection through AppMetrica is disabled; optional location and screenshot collection modules are excluded from the app. AppMetrica crash reporting is disabled.
+
+In the new app version, separate sleep type and sleep duration range parameters have been removed from product events. Earlier versions may have transmitted these parameters; previously collected data may remain subject to the service's retention periods.
 
 Analytics is used to improve functionality, not to personalize advertising in the app.
 
