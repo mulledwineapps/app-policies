@@ -1,65 +1,56 @@
-## Privacy Policy
-Baby Sleep Tracker was created as a free app. This Service is provided by Lugovaya Olesya free of charge and is intended for use as is.
+# Privacy Policy — Baby Sleep Tracker
 
-This page is used to inform visitors about my policy regarding the collection, use and disclosure of personal information if anyone decides to use my Service.
+Last updated: November 29, 2026.
 
-If you decide to use my Service, you agree to the collection and use of information in accordance with this policy. The personal information I collect is used to provide and improve the Service. I will not use or share your information with anyone, except as described in this Privacy Policy.
+Baby Sleep Tracker is provided by Mulledwineapps (Lugovaya Olesya). This policy explains what data is processed when you use the app, why it is processed and how to contact us about privacy.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are available on the Baby Sleep Tracker website, unless otherwise defined in this Privacy Policy.
+## Diary and account data
 
-## Collection and use of information
+The app is intended for parents and other adult caregivers. You may enter information about a child, including a name or nickname, date of birth, sleep and awake records, care events, tags, notes and settings. This information is used to maintain the diary and calculate statistics. Statistics and insights about changes in sleep patterns are calculated on the device.
 
-To improve the experience when using our service, I may request that you provide us with certain personal information, including, but not limited to, your email address. The information I request will be stored on your device and is not collected by me in any way.
+Diary records are stored locally. When you use account and cloud backup features, we process your email address and account identifier for authentication, and the data included in your backup is transferred to Cloud Firestore for storage and restoration. A backup may contain profiles, diary records, notes, tags and settings. When exporting data, you choose where to store the file and whom to share it with.
 
-The application uses third-party services that may collect information used to identify you.
+## App usage analytics
 
-Link to the privacy policy of third-party service providers used by the application
+We use AppMetrica (Yandex) to understand feature usage and improve the app. The service may receive information about app installations, launches and sessions, app and operating system versions, device characteristics, technical identifiers and network information, including IP addresses.
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)					   
+Product analytics events may include screen visits, timer and editor usage, the sleep type selection mode (automatic or manual selection of day or night sleep), whether a note is present, tag counts, selected statistics periods, metric detail views and metric visibility changes. Statistics analytics may include metric type identifiers and the number and types of displayed insights, but not their actual values or text.
 
-## Log data
+Product event parameters do not include children's names, birth dates, child profile identifiers, note contents, complete sleep records or exact sleep dates and times. Advertising identifier collection through AppMetrica is disabled; optional location and screenshot collection modules are excluded from the app. AppMetrica crash reporting is disabled.
 
-I want to inform you that whenever you use my service, in case of an error in the application, I collect data and information (through third-party products) on your phone called Log Data. This log data may include information such as your device's Internet Protocol address (“IP”), device name, operating system version, application configuration when using my Service, the time and date of your use of the Service, and other statistics.
+In the new app version, separate sleep type and sleep duration range parameters have been removed from product events. Earlier versions may have transmitted these parameters; previously collected data may remain subject to the service's retention periods.
 
-## Cookies
+Analytics is used to improve functionality, not to personalize advertising in the app.
 
-Cookies are files with a small amount of data that are usually used as anonymous unique identifiers. They are sent to your browser from the websites you visit and stored in the internal memory of your device.
+## Diagnostics and performance
 
-This service clearly does not use these “cookies". However, the application may use third-party code and libraries that use cookies to collect information and improve their services. You have the option to either accept or reject these cookies and find out when the cookie is sent to your device. If you decide to opt out of our cookies, you may not be able to use some parts of this service.
+We use AppTracer (Tracer) and Firebase Performance Monitoring to identify and fix errors. Diagnostic information may include app version, device model, OS version, session information, technical identifiers, stack traces, error messages, diagnostic logs, operation timing and network request performance.
 
-## Service Providers
+## Third-party services
 
-I can hire third-party companies and individuals for the following reasons:
+The app uses the following providers for functionality, authentication, backups, analytics and diagnostics:
 
-* To facilitate our service;
-* Provide the service on our behalf;
-* To perform services related to the service; or
-* To help us analyze how our service is used.
+- [Google Play Services and Google services](https://policies.google.com/privacy?hl=en).
+- Firebase Authentication, Cloud Firestore and Firebase Performance Monitoring — [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
+- AppMetrica — [Yandex Privacy Policy](https://yandex.com/legal/confidential/) and [AppMetrica data protection information](https://appmetrica.yandex.com/docs/en/data-security/gdpr).
+- AppTracer (Tracer) — [service website and documentation](https://apptracer.ru/).
 
-I want to inform the users of this Service that these third parties have access to their personal information. The reason is to perform the tasks assigned to them on our behalf. However, they are obliged not to disclose or use the information for any other purposes.
+These services receive data needed to perform their respective functions. Data may be processed outside your country of residence, depending on provider infrastructure and service configuration.
 
-## Security
+## Retention, security and deletion
 
-I appreciate your trust in providing us with your personal information, which is why we strive to use commercially acceptable means of protecting it. But remember that no method of transmission over the Internet or method of electronic storage is 100% secure and trouble-free, and I cannot guarantee its absolute security.
+Local records can be deleted using the app. Account and cloud backup data are retained to provide the corresponding features until deleted. Retention of analytics and diagnostic data depends on the settings and policies of the respective services. We seek to limit the data transmitted and protect it, but no method of electronic storage or transmission can be guaranteed to be completely secure.
 
-## Links to other sites
+To request deletion of your account, cloud data or other processed data, contact mulledwineapps@yandex.ru. The account deletion procedure is described on [a separate page](account_deletion.md). Deleting an account does not automatically delete files you have exported and stored outside the app.
 
-This service may contain links to other sites. If you click on a third-party link, you will be redirected to this site. Please note that these external sites are not managed by me. Therefore, I strongly recommend that you read the Privacy Policies of these websites. I do not control and assume no responsibility for the content, privacy policies or practices of any third-party sites or services.
+You may also contact us about access, correction, restriction of processing or objections to processing under applicable law.
 
 ## Children's privacy
 
-These services are not intended for persons under the age of 13. I do not knowingly collect personal information from children under the age of 13. If I find out that a child under the age of 13 has provided me with personal information, I immediately delete it from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I can perform the necessary actions.
+The app is intended for adults, not for independent use by children. Information about a child is entered by a parent or another authorized adult for diary purposes. We do not solicit account registrations from children. If you believe a child has provided data without appropriate authorization, please contact us.
 
- No. Changes to this Privacy Policy
+## Changes and contact
 
-I may update our privacy policy from time to time. Therefore, it is recommended that you periodically review this page for any changes. I will notify you of any changes by posting a new Privacy Policy on this page.
+The current version of this policy is published on this page.
 
-This policy comes into effect from 2023-01-01
-
-## Contact us
-
-If you have any questions or suggestions about my privacy policy, do not hesitate to contact me at mulledwineapps@yandex.ru
-
-This privacy policy page was created at [address](https://github.com/Th1ngshappen/share/blob/main/babysleeptracker_privacy.md ) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com /)
+Privacy inquiries: mulledwineapps@yandex.ru.
